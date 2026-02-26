@@ -19,7 +19,7 @@ public class AdminProductController {
     private final ProductRepository productRepository;
     private final CategoryRepository categoryRepository;
 
-    public AdminProductController(ProductRepository productRepository, CategoryRepository categoryRepository) {
+    AdminProductController(ProductRepository productRepository, CategoryRepository categoryRepository) {
         this.productRepository = productRepository;
         this.categoryRepository = categoryRepository;
     }

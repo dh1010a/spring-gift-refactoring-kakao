@@ -25,7 +25,7 @@ public class KakaoAuthController {
     private final MemberRepository memberRepository;
     private final JwtProvider jwtProvider;
 
-    public KakaoAuthController(
+    KakaoAuthController(
         KakaoLoginProperties properties,
         KakaoLoginClient kakaoLoginClient,
         MemberRepository memberRepository,

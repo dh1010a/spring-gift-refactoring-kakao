@@ -27,7 +27,7 @@ public class OptionController {
     private final OptionRepository optionRepository;
     private final ProductRepository productRepository;
 
-    public OptionController(OptionRepository optionRepository, ProductRepository productRepository) {
+    OptionController(OptionRepository optionRepository, ProductRepository productRepository) {
         this.optionRepository = optionRepository;
         this.productRepository = productRepository;
     }

@@ -21,7 +21,7 @@ public class JwtProvider {
     private final long expiration;
 
     @Autowired
-    public JwtProvider(
+    JwtProvider(
         @Value("${jwt.secret}") String secret,
         @Value("${jwt.expiration}") long expiration
     ) {

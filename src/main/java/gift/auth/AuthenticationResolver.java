@@ -17,7 +17,7 @@ public class AuthenticationResolver {
     private final MemberRepository memberRepository;
 
     @Autowired
-    public AuthenticationResolver(JwtProvider jwtProvider, MemberRepository memberRepository) {
+    AuthenticationResolver(JwtProvider jwtProvider, MemberRepository memberRepository) {
         this.jwtProvider = jwtProvider;
         this.memberRepository = memberRepository;
     }

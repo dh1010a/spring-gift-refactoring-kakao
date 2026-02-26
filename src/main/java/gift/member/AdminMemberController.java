@@ -21,7 +21,7 @@ public class AdminMemberController {
     private final MemberRepository memberRepository;
 
     @Autowired
-    public AdminMemberController(MemberRepository memberRepository) {
+    AdminMemberController(MemberRepository memberRepository) {
         this.memberRepository = memberRepository;
     }
 

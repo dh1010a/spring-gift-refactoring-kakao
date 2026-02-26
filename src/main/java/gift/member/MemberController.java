@@ -25,7 +25,7 @@ public class MemberController {
     private final JwtProvider jwtProvider;
 
     @Autowired
-    public MemberController(MemberRepository memberRepository, JwtProvider jwtProvider) {
+    MemberController(MemberRepository memberRepository, JwtProvider jwtProvider) {
         this.memberRepository = memberRepository;
         this.jwtProvider = jwtProvider;
     }

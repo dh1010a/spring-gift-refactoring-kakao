@@ -25,7 +25,7 @@ public class WishController {
     private final ProductRepository productRepository;
     private final AuthenticationResolver authenticationResolver;
 
-    public WishController(
+    WishController(
         WishRepository wishRepository,
         ProductRepository productRepository,
         AuthenticationResolver authenticationResolver

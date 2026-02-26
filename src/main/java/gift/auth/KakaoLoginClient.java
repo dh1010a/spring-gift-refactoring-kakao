@@ -11,7 +11,7 @@ public class KakaoLoginClient {
     private final KakaoLoginProperties properties;
     private final RestClient restClient;
 
-    public KakaoLoginClient(KakaoLoginProperties properties, RestClient.Builder builder) {
+    KakaoLoginClient(KakaoLoginProperties properties, RestClient.Builder builder) {
         this.properties = properties;
         this.restClient = builder.build();
     }

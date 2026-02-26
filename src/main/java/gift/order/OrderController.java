@@ -29,7 +29,7 @@ public class OrderController {
     private final AuthenticationResolver authenticationResolver;
     private final KakaoMessageClient kakaoMessageClient;
 
-    public OrderController(
+    OrderController(
         OrderRepository orderRepository,
         OptionRepository optionRepository,
         WishRepository wishRepository,
