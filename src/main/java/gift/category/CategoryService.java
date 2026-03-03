@@ -36,6 +36,11 @@ public class CategoryService {
         return CategoryResponse.from(category);
     }
 
+    @Transactional(readOnly = true)
+    public List<Category> getAllCategories() {
+        return categoryRepository.findAll();
+    }
+
     @Transactional
     public void deleteCategory(Long id) {
         categoryRepository.deleteById(id);
