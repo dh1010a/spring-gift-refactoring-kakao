@@ -157,7 +157,7 @@ class WishAcceptanceTest {
         RestAssured.given()
             .when().get("/api/wishes")
             .then()
-            .statusCode(400);
+            .statusCode(401);
     }
 
     @Test
