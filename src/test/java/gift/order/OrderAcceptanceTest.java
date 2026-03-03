@@ -94,7 +94,7 @@ class OrderAcceptanceTest {
             .body(Map.of("optionId", optionId, "quantity", 1, "message", ""))
             .when().post("/api/orders")
             .then()
-            .statusCode(500);
+            .statusCode(400);
     }
 
     @Test
@@ -110,7 +110,7 @@ class OrderAcceptanceTest {
             .body(Map.of("optionId", optionId, "quantity", 10, "message", ""))
             .when().post("/api/orders")
             .then()
-            .statusCode(500);
+            .statusCode(400);
     }
 
     @Test
