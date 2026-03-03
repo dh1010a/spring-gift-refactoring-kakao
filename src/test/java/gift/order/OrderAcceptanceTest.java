@@ -135,7 +135,7 @@ class OrderAcceptanceTest {
             .body(Map.of("optionId", 1, "quantity", 1, "message", ""))
             .when().post("/api/orders")
             .then()
-            .statusCode(400);
+            .statusCode(401);
     }
 
     private String loginExistingMember(String email, String password) {
